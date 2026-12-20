@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.zip
+*.pdf
+*.docx
+*.pptx
+.env
+.env.*
