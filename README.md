@@ -16,7 +16,7 @@ Start with a clear idea, choose a manageable next task, check the result and kee
 
 - People building their first website, app or script with an AI assistant.
 - Independent builders who want to keep their project decisions and progress organized.
-- Anyone who wants a practical starting point without needing GitHub, a code editor, programming experience or paid AI features to begin.
+- Anyone who wants a practical starting point without needing a version control tool, a code editor, programming experience or paid AI features to begin.
 
 Some projects will still require technical knowledge, particular tools or professional review.
 
