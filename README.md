@@ -26,6 +26,8 @@ Guided AI Build Kit v1.1 includes beginner guides, reusable AI instructions, pro
 
 This public repository is a free conceptual introduction. The full guides, prompts, templates, practice materials and optional skill are part of the commercial download.
 
+[Get the complete Guided AI Build Kit on Polar](https://buy.polar.sh/polar_cl_4umYcT1GMv9EOtIVyYM5RT2Xj6H5zhn7oTb2L4cYsgP)
+
 ## Important boundary
 
 The kit supports your own decisions and checks. It does not guarantee correct, secure or production-ready software, lower AI costs, or compatibility with every platform. You remain responsible for the work you create and release.
